@@ -8,7 +8,7 @@
 # Extra service flags go after the image name, e.g. `mrcd --cors-origin https://example.org`.
 #
 # Base pinned by digest (python:3.12-slim, multi-arch index); Python dependencies pinned in docker/constraints.txt.
-FROM python:3.12-slim@sha256:57cd7c3a7a273101a6485ba99423ee568157882804b1124b4dd04266317710de
+FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 
 ARG MRCD_VERSION=0.4.0
 ARG TORCH_VERSION=2.9.1
