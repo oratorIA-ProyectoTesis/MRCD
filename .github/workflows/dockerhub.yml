@@ -59,7 +59,7 @@ jobs:
           docker buildx imagetools inspect "$DST:$V"
 
       - name: Publish the Docker Hub overview
-        uses: peter-evans/dockerhub-description@v4
+        uses: peter-evans/dockerhub-description@v5
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
